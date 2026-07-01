@@ -48,11 +48,11 @@ The app ensures each user has their own personalized habit tracker with secure a
 
 ## 📸 Screenshots
 
-<img width="603" height="1311" alt="Simulator Screenshot - iPhone 17 - 2026-07-01 at 22 37 21" src="https://github.com/user-attachments/assets/522c19d9-23ee-44f9-9364-e31fd73f4f38" />
+<img alt="Simulator Screenshot - iPhone 17 - 2026-07-01 at 22 37 21" src="https://github.com/user-attachments/assets/522c19d9-23ee-44f9-9364-e31fd73f4f38" />
 
-<img width="603" height="1311" alt="Simulator Screenshot - iPhone 17 - 2026-07-01 at 22 37 26" src="https://github.com/user-attachments/assets/b2a6cdbe-ed33-4ea5-86c5-a84c36300a40" />
+<img alt="Simulator Screenshot - iPhone 17 - 2026-07-01 at 22 37 26" src="https://github.com/user-attachments/assets/b2a6cdbe-ed33-4ea5-86c5-a84c36300a40" />
 
-<img width="603" height="1311" alt="Simulator Screenshot - iPhone 17 - 2026-07-01 at 22 37 32" src="https://github.com/user-attachments/assets/0760560f-e875-48af-8aa1-c03056668c7c" />
+<img alt="Simulator Screenshot - iPhone 17 - 2026-07-01 at 22 37 32" src="https://github.com/user-attachments/assets/0760560f-e875-48af-8aa1-c03056668c7c" />
 
 ---
 
